@@ -1,0 +1,29 @@
+{
+  "_about": [
+    "regulated: no = the provider's own terms rule out data covered by laws such as HIPAA. Beam accepts health data only under a signed Enterprise agreement. Missing = not checked, which is not a yes.",
+    "min_spend: smallest first payment or monthly plan in $; the provider is hidden when --budget is below it.",
+    "trust: high = medal tier (Platinum to Bronze) in SemiAnalysis ClusterMAX 3.0, Sept 2026 (clustermax.ai/v3).",
+    "trust: medium = 'Participation' tier there, or not rated/not testable but with its own public status page.",
+    "trust: low = rated Underperforming, or no independent evidence found.",
+    "ClusterMAX ranks managed multi-node clusters, not single-GPU rentals, so treat it as one signal. Re-check when a new edition is out."
+  ],
+  "nebius":       {"min_spend": 25, "trust": "high",   "kind": "datacentre", "why": "ClusterMAX Platinum", "url": "https://console.nebius.com"},
+  "lambda":       {"trust": "high",   "kind": "datacentre", "why": "ClusterMAX Silver", "url": "https://cloud.lambda.ai"},
+  "verda":        {"trust": "high",   "kind": "datacentre", "why": "ClusterMAX Bronze (formerly DataCrunch)", "url": "https://console.verda.com"},
+  "crusoe":       {"trust": "high",   "kind": "datacentre", "why": "ClusterMAX Bronze", "url": "https://console.crusoecloud.com"},
+  "hyperstack":   {"trust": "high",   "kind": "datacentre", "why": "ClusterMAX Bronze", "url": "https://console.hyperstack.cloud"},
+  "digitalocean": {"trust": "high",   "kind": "datacentre", "why": "ClusterMAX Bronze", "url": "https://cloud.digitalocean.com"},
+  "runpod":           {"trust": "medium", "kind": "datacentre", "why": "ClusterMAX Participation; Secure Cloud = data centres", "url": "https://console.runpod.io/deploy"},
+  "runpod-community": {"trust": "medium", "kind": "marketplace", "why": "ClusterMAX Participation; Community Cloud = third-party hosts", "url": "https://console.runpod.io/deploy"},
+  "vast":         {"trust": "medium", "kind": "marketplace", "why": "ClusterMAX Participation; third-party hosts, filtered by their reliability score", "url": "https://cloud.vast.ai"},
+  "vultr":        {"trust": "medium", "kind": "datacentre", "why": "ClusterMAX Participation", "url": "https://my.vultr.com"},
+  "scaleway":     {"trust": "medium", "kind": "datacentre", "why": "ClusterMAX could not test it; public status page", "url": "https://console.scaleway.com"},
+  "modal":        {"trust": "medium", "kind": "serverless", "why": "not rated by ClusterMAX; public status page", "url": "https://modal.com"},
+  "beam":         {"min_spend": 20, "regulated": "no", "trust": "medium", "kind": "serverless", "why": "not rated by ClusterMAX; public status page (1 critical, 2 minor incidents Oct-Dec 2026)", "url": "https://platform.beam.cloud"},
+  "thunder":      {"regulated": "no", "trust": "medium", "kind": "datacentre", "why": "not rated by ClusterMAX; public status page, young company", "url": "https://console.thundercompute.com"},
+  "massedcompute": {"trust": "low", "kind": "datacentre", "why": "ClusterMAX Underperforming", "url": "https://platform.shadeform.ai"},
+  "denvr":         {"trust": "low", "kind": "datacentre", "why": "ClusterMAX could not test it; no other evidence checked", "url": "https://platform.shadeform.ai"},
+  "boostrun":      {"trust": "low", "kind": "datacentre", "why": "ClusterMAX could not test it; no other evidence checked", "url": "https://platform.shadeform.ai"},
+  "excesssupply":  {"trust": "low", "kind": "datacentre", "why": "no independent evidence found", "url": "https://platform.shadeform.ai"},
+  "imwt":          {"trust": "low", "kind": "datacentre", "why": "no independent evidence found", "url": "https://platform.shadeform.ai"}
+}
