@@ -8,7 +8,7 @@ An agent skill that finds the best cloud GPU to rent for a training job. It comp
 gh repo clone Techie-Ernie/gpu-picker ~/.claude/skills/gpu-picker
 ```
 
-Needs Python 3.8 or newer, with no other packages and no API keys. Runpod will need `RUNPOD_API_KEY` once its open price feed closes in early 2027.
+Needs Python 3.9 or newer, with no other packages and no API keys. Runpod will need `RUNPOD_API_KEY` once its open price feed closes in early 2027.
 
 ## Use
 
